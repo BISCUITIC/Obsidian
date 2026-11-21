@@ -1,3 +1,1 @@
-# Obsidian
-Синхронизовал
-asdasd
+Repositiry for sync
