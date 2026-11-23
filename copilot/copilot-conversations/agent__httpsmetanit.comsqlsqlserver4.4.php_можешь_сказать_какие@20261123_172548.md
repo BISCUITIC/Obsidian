@@ -54,3 +54,60 @@ Let's write a well-structured update for `SQL/SQL and TSQL.md`.Let's edit `SQL/S
 Можешь посмотреть обновленную заметку в хранилище! Когда дойдешь до следующих глав (группировка, подзапросы, соединения и т.д.), дай знать — с удовольствием дополним конспект дальше.
 <!-- copilot-message {"tools":["read (read): SQL/SQL and TSQL.md","edit (edit): SQL/SQL and TSQL.md"]} -->
 [Timestamp: 2026/11/23 17:27:37]
+
+**user**: Не-не каждая глава должна быть отдельной папкой. А каждая тема заметкой в этой папке. И постарайся исправить неточности на сайте
+<!-- copilot-message {"notes":["SQL/SQL and TSQL.md"]} -->
+[Timestamp: 2026/11/23 17:31:26]
+
+**ai**: Let's check if there are any other files. Only `SQL/SQL and TSQL.md`.
+Let's restructure `SQL/` so that:
+1. `SQL/SQL and TSQL.md` can serve as an index/hub note (or we can keep it as an overview table of contents linking to the chapters and topics via wikilinks!).
+2. We create subfolders for each of the first 4 chapters.
+3. Inside each subfolder, we create markdown notes for each topic, containing well-written, accurate notes based on Metanit but refined/corrected where Metanit simplifies too much or has slight omissions.
+
+Let's carefully verify what inaccuracies or nuances in Metanit we can improve or correct:
+- **Metanit**: Often omits details about `NULL` comparisons (e.g. `WHERE column = NULL` vs `WHERE column IS NULL`), multi-part identifiers, collation nuances (`COLLATE`), transaction implications of `GO`, explicit column lists in `INSERT` statements (best practice vs omitting column names), order of execution of SQL clauses (`FROM` -> `WHERE` -> `GROUP BY` -> `HAVING` -> `SELECT` -> `DISTINCT` -> `ORDER BY` -> `OFFSET/FETCH`), etc.
+- Let's make sure these technical nuances are explicitly and correctly explained in our notes!
+
+Let's create the folder and note structure using `write`.
+
+### Chapter 1: `SQL/Глава 1. Введение в MS SQL Server и T-SQL/`
+- `Что такое SQL Server и T-SQL.md`
+- `Установка MS SQL Server 2022.md`
+- `Установка SQL Server Management Studio (SSMS).md`
+- `Установка LocalDB.md`
+
+### Chapter 2: `SQL/Глава 2. Начало работы с MS SQL Server/`
+- `Создание базы данных.md`
+- `Создание таблиц.md`
+- `Первый запрос на T-SQL.md`
+
+### Chapter 3: `SQL/Глава 3. Основы T-SQL. DDL/`
+- `Создание и удаление базы данных.md`
+- `Создание и удаление таблиц.md`
+- `Типы данных T-SQL.md`
+- `Ограничения столбцов и таблиц (Constraints).md`
+- `Внешние ключи (Foreign Keys).md`
+- `Изменение таблицы (ALTER TABLE).md`
+- `Пакеты и команда GO.md`
+
+### Chapter 4: `SQL/Глава 4. Основы T-SQL. DML/`
+- `Добавление данных (INSERT).md`
+- `Выборка данных (SELECT).md`
+- `Сортировка (ORDER BY).md`
+- `Извлечение диапазона строк (TOP, OFFSET, FETCH).md`
+- `Фильтрация данных (WHERE).md`
+- `Операторы фильтрации.md`
+- `Обновление данных (UPDATE).md`
+- `Удаление данных (DELETE).md`
+
+Let's write these files step by step. Let's start with updating `SQL/SQL and TSQL.md` to be an index note linking to these chapters.Now let's create the notes for Chapter 1.Let's continue writing the notes for Chapter 1 and onwards.
+
+### Глава 1: `SQL/Глава 1. Введение в MS SQL Server и T-SQL/`
+Let's create the hub note for Chapter 1 and its topic notes.Now let's create the topic notes for Chapter 1.Let's write the remaining Chapter 1 notes.Let's write SSMS and LocalDB notes for Chapter 1.Let's create LocalDB note for Chapter 1.Now let's create Chapter 2: `SQL/Глава 2. Начало работы с MS SQL Server/`.Let's write the notes for Chapter 2 topics.Let's write the table creation and first query notes for Chapter 2.
+
+**Error:** Internal error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
+Please retry in 37.186063933s.
+<!-- copilot-message {"tools":["glob (search): SQL","write (edit): SQL/SQL and TSQL.md","write (edit): SQL/Глава 1. Введение в MS SQL Server и T-SQL/Глава 1. Введение в MS SQL Server и T-SQL.md","write (edit): SQL/Глава 1. Введение в MS SQL Server и T-SQL/Что такое SQL Server и T-SQL.md","write (edit): SQL/Глава 1. Введение в MS SQL Server и T-SQL/Установка MS SQL Server 2022.md","write (edit): SQL/Глава 1. Введение в MS SQL Server и T-SQL/Установка SQL Server Management Studio (SSMS).md","write (edit): SQL/Глава 1. Введение в MS SQL Server и T-SQL/Установка LocalDB.md","write (edit): SQL/Глава 2. Начало работы с MS SQL Server/Глава 2. Начало работы с MS SQL Server.md","write (edit): SQL/Глава 2. Начало работы с MS SQL Server/Создание базы данных.md","write (edit): SQL/Глава 2. Начало работы с MS SQL Server/Создание таблиц.md"]} -->
+[Timestamp: 2026/11/23 17:31:26]
