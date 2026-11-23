@@ -726,4 +726,5 @@ CREATE TABLE Employees
 [Timestamp: 2026/11/23 20:14:36]
 
 **ai**: 
+<!-- copilot-message {"tools":["glob (search): SQL","read (read): SQL/Глава 3. Основы T-SQL. DDL/Создание и удаление таблиц.md","read (read): SQL/Глава 3. Основы T-SQL. DDL/Глава 3. Основы T-SQL. DDL.md"]} -->
 [Timestamp: 2026/11/23 20:14:36]
