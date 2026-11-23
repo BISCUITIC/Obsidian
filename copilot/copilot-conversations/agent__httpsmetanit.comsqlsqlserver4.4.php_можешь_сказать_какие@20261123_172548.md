@@ -125,5 +125,5 @@ Please retry in 15.286216415s.
 <!-- copilot-message {"notes":["SQL/Глава 1. Введение в MS SQL Server и T-SQL/Установка MS SQL Server 2022.md"]} -->
 [Timestamp: 2026/11/23 17:38:55]
 
-**ai**: 
+**ai**: **Error:** Internal error: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
 [Timestamp: 2026/11/23 17:38:55]
