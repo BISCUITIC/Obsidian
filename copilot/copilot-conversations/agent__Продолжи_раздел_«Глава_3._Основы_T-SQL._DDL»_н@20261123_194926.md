@@ -725,6 +725,6 @@ CREATE TABLE Employees
 <!-- copilot-message {"notes":["SQL/Глава 3. Основы T-SQL. DDL/Шпаргалка по типам данных и лучшим практикам.md"]} -->
 [Timestamp: 2026/11/23 19:49:38]
 
-**ai**: 
+**ai**: **Error:** Internal error: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
 <!-- copilot-message {"tools":["glob (search): SQL/Глава 3. Основы T-SQL. DDL","read (read): SQL/Глава 3. Основы T-SQL. DDL/Создание и удаление таблиц.md","read (read): SQL/Глава 3. Основы T-SQL. DDL/Глава 3. Основы T-SQL. DDL.md","edit (edit): SQL/Глава 3. Основы T-SQL. DDL/Глава 3. Основы T-SQL. DDL.md"]} -->
 [Timestamp: 2026/11/23 19:49:38]
