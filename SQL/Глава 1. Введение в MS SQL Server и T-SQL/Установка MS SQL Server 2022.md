@@ -16,3 +16,4 @@ MS SQL Server поставляется в нескольких редакция�
 2. Выбор компонентов (Database Engine Services — ядро СУБД обязательно).
 3. Настройка экземпляра (Instance configuration): Named instance (именованный) или Default instance (по умолчанию `MSSQLSERVER`).
 4. Настройка службы (Service Accounts) и режима аутентификации (Authentication Mode): рекомендуется **Mixed Mode** (Windows Authentication + SQL Server Authentication) с заданием пароля для учетной записи `sa` (System Administrator).
+	
