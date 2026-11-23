@@ -15,14 +15,10 @@ created: 2026-11-21
 
 ### [[Глава 1. Введение в MS SQL Server и T-SQL|Глава 1. Введение в MS SQL Server и T-SQL]]
 - [[Что такое SQL Server и T-SQL]]
-- [[Установка MS SQL Server 2022]]
-- [[Установка SQL Server Management Studio (SSMS)]]
-- [[Установка LocalDB]]
 
 ### [[Глава 2. Начало работы с MS SQL Server|Глава 2. Начало работы с MS SQL Server]]
 - [[Создание базы данных]]
 - [[Создание таблиц]]
-- [[Первый запрос на T-SQL]]
 
 ### [[Глава 3. Основы T-SQL. DDL|Глава 3. Основы T-SQL. DDL]]
 - [[Создание и удаление базы данных]]
