@@ -725,5 +725,5 @@ CREATE TABLE Employees
 <!-- copilot-message {"notes":["SQL/Глава 3. Основы T-SQL. DDL/Создание и удаление таблиц.md"]} -->
 [Timestamp: 2026/11/23 19:53:12]
 
-**ai**: 
+**ai**: **Error:** Internal error: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.
 [Timestamp: 2026/11/23 19:53:12]
