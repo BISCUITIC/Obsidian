@@ -69,5 +69,5 @@ Microsoft.EntityFrameworkCore.Analyzers: содержит функционал �
 <!-- copilot-message {"notes":["_system/AGENTS.md"]} -->
 [Timestamp: 2026/12/16 19:43:41]
 
-**ai**: 
+**ai**: **Error:** Internal error: Rate limit exceeded
 [Timestamp: 2026/12/16 19:43:41]
