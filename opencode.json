@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "bb3fb084-027b-4916-8968-9a4cc23778f4": {
+      "name": "Local Qwen",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      },
+      "models": {
+        "qwen3.5:9b-q4_K_M": {
+          "name": "Qwen 3.5 9B",
+          "limit": {
+            "context": 16384,
+            "output": 3072
+          }
+        }
+      }
+    }
+  }
+}
