@@ -94,5 +94,7 @@ Fluent API
 [Timestamp: 2026/12/19 20:46:59]
 
 **ai**: Я изучу шаблон конспекта и создам соответствующую заметку на основе статьи.
+
+**Error:** Internal error: Response still truncated after two output token limit continuations
 <!-- copilot-message {"tools":["read (read): _system/DotNet_Study_Template.md"]} -->
 [Timestamp: 2026/12/19 20:46:59]
