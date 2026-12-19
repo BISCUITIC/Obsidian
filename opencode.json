@@ -10,6 +10,9 @@
       "models": {
         "qwen3.5:9b-q4_K_M": {
           "name": "Qwen 3.5 9B",
+          "body": {
+            "reasoning_effort": "none"
+          },
           "limit": {
             "context": 16384,
             "output": 3072
