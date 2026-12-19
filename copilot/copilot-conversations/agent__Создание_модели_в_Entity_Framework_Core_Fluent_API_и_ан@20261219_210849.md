@@ -6,6 +6,7 @@ sessionId: "ses_d70826f6cffeVHlwsyGf1SdHqR"
 model: '{"baseModelId":"bb3fb084-027b-4916-8968-9a4cc23778f4/qwen3.5:9b-q4_K_M","effort":"none"}'
 tags:
   - copilot-conversation
+usage: '{"usedTokens":13504,"contextWindow":16384,"updatedAt":1797703954574}'
 ---
 
 **user**: "Создание модели в Entity Framework Core
