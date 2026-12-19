@@ -7,7 +7,7 @@ model: '{"baseModelId":"bb3fb084-027b-4916-8968-9a4cc23778f4/qwen3.5:9b-q4_K_M",
 tags:
   - copilot-conversation
 topic: "Entity Framework Core Модель Fluent API Аннотации"
-usage: '{"usedTokens":9541,"contextWindow":16384,"updatedAt":1797703987650}'
+usage: '{"usedTokens":9589,"contextWindow":16384,"updatedAt":1797704138134}'
 ---
 
 **user**: "Создание модели в Entity Framework Core
