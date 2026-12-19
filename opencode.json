@@ -10,8 +10,12 @@
       "models": {
         "qwen3.5:9b-q4_K_M": {
           "name": "Qwen 3.5 9B",
+          "settings": {
+            "reasoningEffort": "none"
+          },
           "body": {
-            "reasoning_effort": "none"
+            "reasoning_effort": "none",
+            "think": false
           },
           "limit": {
             "context": 16384,
